@@ -21,5 +21,10 @@ public class Weapons implements ModInitializer {
         Item bow = Registry.register(Registries.ITEM, bowKey,
                 new IceCrossbow(new Item.Settings().registryKey(bowKey).maxCount(1)));
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.COMBAT).register(entries -> entries.add(bow));
+
+        RegistryKey<Item> swordKey = RegistryKey.of(RegistryKeys.ITEM, Identifier.of("myhud", "satan_sword"));
+        Item sword = Registry.register(Registries.ITEM, swordKey, new SatanSword(new Item.Settings()
+                .registryKey(swordKey).sword(net.minecraft.item.ToolMaterial.NETHERITE, 5.0f, -2.4f).fireproof()));
+        ItemGroupEvents.modifyEntriesEvent(ItemGroups.COMBAT).register(entries -> entries.add(sword));
     }
 }
