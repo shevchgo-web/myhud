@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "myhud",
-  "version": "2.0",
+  "version": "3.0",
   "name": "MyHUD",
   "environment": "*",
   "entrypoints": { "main": ["com.example.myhud.Weapons"], "client": ["com.example.myhud.MyHud"] },

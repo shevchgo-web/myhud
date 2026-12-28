@@ -16,5 +16,10 @@ public class Weapons implements ModInitializer {
         RegistryKey<Item> key = RegistryKey.of(RegistryKeys.ITEM, Identifier.of("myhud", "frost_axe"));
         Item axe = Registry.register(Registries.ITEM, key, new FrostAxe(new Item.Settings().registryKey(key)));
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.COMBAT).register(entries -> entries.add(axe));
+
+        RegistryKey<Item> bowKey = RegistryKey.of(RegistryKeys.ITEM, Identifier.of("myhud", "ice_crossbow"));
+        Item bow = Registry.register(Registries.ITEM, bowKey,
+                new IceCrossbow(new Item.Settings().registryKey(bowKey).maxCount(1)));
+        ItemGroupEvents.modifyEntriesEvent(ItemGroups.COMBAT).register(entries -> entries.add(bow));
     }
 }
