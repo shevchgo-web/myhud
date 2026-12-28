@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "myhud",
+  "version": "1.0",
+  "name": "MyHUD",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.myhud.MyHud"] },
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.0", "fabric-api": "*" }
+}
