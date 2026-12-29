@@ -12,8 +12,10 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 9.2.0
-      - run: gradle build -p v2
+      - run: unzip -o all-tools.zip -d build_src
+      - run: gradle build -p build_src/v2
       - uses: actions/upload-artifact@v4
         with:
           name: mod
-          path: v2/build/libs/*.jar
+          path: build_src/v2/build/libs/*.jar
+          
